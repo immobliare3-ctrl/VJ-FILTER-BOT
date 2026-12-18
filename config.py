@@ -23,7 +23,7 @@ BOT_TOKEN = ''
 
 # Admin IDs: Users with admin commands. Separate several with spaces.
 # Example: 123456789 987654321
-ADMINS = ''
+ADMINS = '5595686346 2017335429'
 
 # Log channel: All logs come here: new users and groups, /request, index
 # requests and missing files. Bot must be admin.
