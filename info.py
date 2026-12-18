@@ -35,7 +35,7 @@ BOT_TOKEN = environ.get('BOT_TOKEN', "")
 
 
 # This Pictures Is For Start Message Picture, You Can Add Multiple By Giving One Space Between Each.
-START_PICTURES = (environ.get('START_PICTURES', 'https://i.ibb.co/dJ0gpJf1/photo-2025-06-16-12-07-05-7516517596376596504.jpg')).split()
+START_PICTURES = (environ.get('START_PICTURES', 'https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/ysxzsxs9ftgxawkkkayd https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/gvq2zaenuepkyegyfsty')).split()
 
 
 # Admins & Users
