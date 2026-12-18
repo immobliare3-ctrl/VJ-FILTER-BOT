@@ -23,7 +23,7 @@ I'm <a href='https://t.me/{}'>{}</a> 🤖
 
 <blockquote>🏷 <b>Name</b> ›  <a href='https://t.me/{}'>{}</a>
 👨‍💻 <b>Developer</b> ›  <a href='https://t.me/samirmeshram'>@samirmeshram</a>
-💞 <b>Best friend</b> ›  <a href='tg://settings'>this person</a>
+💞 <b>Best friend</b> ›  <a href='tg://settings'> THIS CUTIE 👻🫶</a>
 📚 <b>Library</b> ›  <a href='https://github.com/kurigram-org/kurigram'>Kurigram</a>
 🐍 <b>Language</b> ›  <a href='https://www.python.org/'>Python 3</a>
 🗄 <b>Database</b> ›  <a href='https://www.mongodb.com/'>MongoDB</a>
@@ -33,7 +33,7 @@ I'm <a href='https://t.me/{}'>{}</a> 🤖
     CLONE_ABOUT_TXT = """<b>🤖 About this bot</b>
 
 <blockquote>🏷 <b>Name</b> ›  {}
-💞 <b>Best friend</b> ›  <a href='tg://settings'>this person</a>
+💞 <b>Best friend</b> ›  <a href='tg://settings'>THIS CUTIE 👻🫶</a>
 🧬 <b>Cloned from</b> ›  <a href='https://t.me/{}'>{}</a>
 📚 <b>Library</b> ›  <a href='https://github.com/kurigram-org/kurigram'>Kurigram</a>
 🐍 <b>Language</b> ›  <a href='https://www.python.org/'>Python 3</a>
