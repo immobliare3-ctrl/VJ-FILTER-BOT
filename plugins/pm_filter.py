@@ -876,15 +876,13 @@ async def cb_handler(client: Client, query: CallbackQuery):
             InputMediaPhoto(random.choice(START_PICTURES), caption=script.CLONE_TXT, parse_mode=enums.ParseMode.HTML),
             reply_markup=reply_markup
         )
-        
-    elif query.data == "about":
-        buttons = [[
-            InlineKeyboardButton('Support Group', url=GROUP_LINK),
-            InlineKeyboardButton('Source Code', url="https://github.com/VJBots/VJ-FILTER-BOT")
-        ],[
-            InlineKeyboardButton('Home', callback_data='start'),
-            InlineKeyboardButton('Close', callback_data='close_data')
-        ]]
+      elif query.data == "about":
+    buttons = [[
+        InlineKeyboardButton('Support Group', url=GROUP_LINK)
+    ],[
+        InlineKeyboardButton('Home', callback_data='start'),
+        InlineKeyboardButton('Close', callback_data='close_data')
+    ]]
         reply_markup = InlineKeyboardMarkup(buttons)
         await query.message.edit_media(
             InputMediaPhoto(random.choice(START_PICTURES), caption=script.ABOUT_TXT.format(temp.U_NAME, temp.B_NAME, OWNER_LINK), parse_mode=enums.ParseMode.HTML),
@@ -1130,7 +1128,7 @@ async def send_filters(client, message, settings, text=None):
         cached_keywords(group_id, lambda: get_filters(group_id)))
     sent = []
     keyword = _matching_keyword(global_words, name)
-    if keyword:
+    if keyword: the 
         sent.append(await _send_filter(client, message, await find_gfilter('gfilters', keyword), False))
     keyword = _matching_keyword(group_words, name)
     if keyword:
