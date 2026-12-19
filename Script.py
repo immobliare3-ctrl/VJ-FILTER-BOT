@@ -22,7 +22,7 @@ I'm <a href='https://t.me/{}'>{}</a> 🤖
     ABOUT_TXT = """<b>🤖 About ☆•ʙᴀʏᴍᴀx•☆</b>
 
 <blockquote>🏷 <b>Name</b> ›  <a href='https://t.me/{}'>{}</a>
-👨‍💻 <b>Developer</b> ›  <a href='https://t.me/Baratheone'>@BARATHEONE</a>
+👨‍💻 <b>Developer</b> ›  <a href='https://t.me/samirmeshram'>@baratheone</a>
 💞 <b>Best friend</b> ›  <a href='tg://settings'> THIS CUTIE 👻🫶</a>
 📚 <b>Library</b> ›  <a href='t.me/Baratheone'>@BARATHEONE</a>
 🐍 <b>Language</b> ›  <a href='https://www.python.org/'>Python 3</a>
