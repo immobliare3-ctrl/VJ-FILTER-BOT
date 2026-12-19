@@ -79,7 +79,7 @@ SPELL_CHECK_REPLY = ''
 
 # Auto spelling correction: Corrects a wrongly typed movie name and
 # searches again by itself.
-AI_SPELL_CHECK = ''
+AI_SPELL_CHECK = 'True'
 
 # Report missing files: Sends a note to the log channel when a search
 # finds nothing.
